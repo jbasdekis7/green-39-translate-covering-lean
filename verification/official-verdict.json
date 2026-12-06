@@ -1,0 +1,16 @@
+{
+  "file": "proofs/Green39.green_39.variant_theta.lean",
+  "type": "proof",
+  "problem": "Green39.green_39.variant_theta",
+  "ok": true,
+  "kind": "open",
+  "polarity": "disproof",
+  "theorem": "OMA.disproof",
+  "imports": "FormalConjectures.GreensOpenProblems.«39»",
+  "errors": [],
+  "target": "type_of% @Green39.green_39.variant_theta",
+  "decl": "Green39.green_39.variant_theta",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "log": "Try this:\n  [apply] abel_nf\nOMA_AUDIT_bee3194d23e2bb40fedf426cbd4e90ca\n'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
