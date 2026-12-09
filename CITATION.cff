@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this disproof or its verification code, cite it as below."
+type: software
+title: "Green 39: Lean 4 disproof of Ben Green's Open Problem 39 (θ = 1/2 translate-covering variant)"
+abstract: >-
+  A kernel-verified Lean 4.33.1 disproof of the Formal Conjectures variant Green39.green_39.variant_theta of
+  Ben Green's Open Problem 39. At theta = 1/2, for every fixed integer budget d >= 1 there is a constant
+  gamma_d > 0 such that a uniformly random floor(sqrt p)-subset of Z/pZ leaves at least gamma_d * p positions
+  uncovered under every choice of at most d * floor(sqrt p) translates, with probability tending to 1 as p
+  grows through the primes. The proof adapts and parameterizes Jordan's fixed-100 Lean disproof
+  (Conjectures.io) and uses the cofinal integer-budget bridge of @alecsphys (Left to Solve note 514760).
+  The archive holds the exact 524,199-byte proof merged in lefttosolve2/open-math-agents pull request
+  205595 and a readable pre-minification version. Only the standard axioms are used.
+authors:
+  - family-names: Basdekis
+    given-names: James
+    alias: jbasdekis7
+doi: "10.6084/m9.figshare.35259664"
+url: "https://doi.org/10.6084/m9.figshare.35259664"
+repository-code: "https://github.com/jbasdekis7/green-39-translate-covering-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - Ben Green Problem 39
+  - additive combinatorics
+  - probabilistic combinatorics
+  - translate covering
+  - Lean 4
+  - formal verification

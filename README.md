@@ -1,5 +1,7 @@
 # Green 39: covering by translates in Lean 4
 
+[![DOI 10.6084/m9.figshare.35259664](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35259664-0969da)](https://doi.org/10.6084/m9.figshare.35259664)
+
 Imagine marking $k$ positions on a clock with a prime number $p$ of positions. You may rotate the entire pattern and overlay as many copies as your budget allows. After seeing the marks, how many copies do you need to hit every position? Ben Green's Problem 39 asks whether $100\lfloor\sqrt p\rfloor$ copies usually suffice when the marks are chosen uniformly at random and $k=\lfloor\sqrt p\rfloor$. [Green, *100 Open Problems*, Problem 39](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.39)
 
 **Every fixed multiple of $\sqrt p$ falls short.** For each fixed integer $d\ge1$, there is a constant $\gamma_d>0$ such that, with probability tending to one as $p$ grows through the primes, **every** choice of at most $d\lfloor\sqrt p\rfloor$ translates leaves at least $\gamma_d p$ positions uncovered. The choices may depend on the entire pattern. The constant $\gamma_d$ and how large $p$ must be can both depend on $d$. [Mathematical derivation](docs/DERIVATION.md) · [Linear-hole theorem in Lean](verification/LinearHoles.lean)
@@ -77,5 +79,13 @@ OMA_FC="$(cd ../formal-conjectures && pwd)" bash tools/oma.sh check Green39.gree
 ```
 
 The lint JSON should report `"ok": true`. The check prints `ACCEPTED` and writes `.oma/verdict.json`. Its audit marker is generated anew on each run. [Archived official verdict](verification/official-verdict.json)
+
+## How to cite
+
+Release v1.0.0 is archived on Figshare with a permanent DOI.
+
+> Basdekis, James (2026). *Green 39: Lean 4 disproof of Ben Green's Open Problem 39 (θ = 1/2 translate-covering variant)* (v1.0.0). figshare. Software. https://doi.org/10.6084/m9.figshare.35259664
+
+Machine-readable metadata is in [CITATION.cff](CITATION.cff). Please also credit the prior work this builds on, listed under [Attribution & Prior Art](#attribution--prior-art).
 
 The archive includes the upstream Apache License 2.0 and a record of the separate provenance of Jordan's source. [License](LICENSE) · [Attribution and license notice](NOTICE.md)
